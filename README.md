@@ -78,11 +78,6 @@ The analysis highlights important factors influencing hotel booking cancellation
 
 ---
 
-## 📷 (Optional)
-
-*Add screenshots of your Excel charts and dashboards here*
-
----
 
 ## 👨‍💻 Author
 
